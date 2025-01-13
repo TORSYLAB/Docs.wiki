@@ -24,15 +24,39 @@ The TORSY and bonus system is designed to boost user engagement while rewarding 
 
 ## 3.1. User Dashboard
 
-Each user has a personalized dashboard showing:
+`Each user has a personalized dashboard showing:`
 
-* Total accumulated TORSY.
+`* Total accumulated TORSY.`
 
-* Mission-specific TORSY earnings.
+`* Mission-specific TORSY earnings.`
 
-* Progress toward the next badge.
+`* Progress toward the next badge.`
 
-* History of bonuses received.
+`* History of bonuses received.`
 
 ## 3.2. Leaderboard and Cycles
 
+`* Rankings reset monthly, offering everyone a chance to stand out.`
+
+`* TORSY remains valid for unlocking badges and claiming rewards.`
+
+# 4. Redeeming TORSY
+
+## 4.1. TORSY Exchange
+
+`* Rewards: Access premium packages, exclusive missions, or events.`
+
+`* Redemption: Based on the activity or reward type.`
+
+***
+
+## 4.2. Leaderboard Rewards
+
+![Lea](https://github.com/user-attachments/assets/0185b726-ba78-4994-aeb1-9a0bcdbf69bc)
+
+# 5. Strategy to Maximize TORSY
+
+`1. Plan Missions: Focus on tasks with higher TORSY rewards.`
+`1. Stay Consistent: Participate daily for consistency bonuses.`
+`1. Collaborate: Team missions offer extra bonuses.`
+`1. Join Events: Participate in special raids and challenges for maximum returns.`
