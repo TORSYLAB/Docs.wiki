@@ -5,12 +5,4 @@ The TORSY and bonus system is designed to boost user engagement while rewarding 
 # 1. TORSY System
 ## 1.1. How to Earn TORSY?
 
-Mission Type   | Action          | TORSY Reward
-
-Basic Missions | Like on Twitter | 4 TORSY (~$0.01)
-
-
-
-<!--EndFragment-->
-</body>
-</html>
+https://ibb.co/r2ZqJPP
