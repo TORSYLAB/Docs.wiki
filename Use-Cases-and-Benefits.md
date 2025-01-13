@@ -42,8 +42,6 @@ With this package, the project achieves:
 * Direct Engagement: Interactions enhance credibility and attract potential investors.
 * Transparency: The TORSY dashboard allows real-time tracking of progress and results.
 
-***
 
-TORSY Engage to Earn bridges the gap between passionate users and ambitious projects, delivering impactful marketing results while rewarding active community participation. 🚀
-***
+> TORSY Engage to Earn bridges the gap between passionate users and ambitious projects, delivering impactful marketing results while rewarding active community participation. 🚀
 
