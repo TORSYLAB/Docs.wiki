@@ -19,6 +19,9 @@ Benefits for Anna:
 * Transparency: Her earnings are instantly visible and traceable.
 * Efficiency: She optimizes her free time while earning rewards.
 
+***
+
+
 Scenario for Project Owner 🪙
 
 Example:
@@ -29,6 +32,9 @@ With this package, the project achieves:
 * Publishing a key tweet that gets liked, commented on, and retweeted by 150 users.
 * Creating a lively discussion on Telegram with active participants.
 * Reaching hundreds of additional users through viral engagement.
+
+***
+
 
 ### Results for the Project
 
