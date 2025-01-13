@@ -22,5 +22,24 @@
 
 > Exchanged or transferred to your Phantom Wallet for further use.
 
-> With TORSY Engage to Earn, turning your engagement into real rewards has never been easier! 🚀
+# For Project Owners 🪙
 
+1. Connect with Your Phantom Wallet and Set Up Your Project 💼
+
+2. Register on the TORSY app and provide all necessary information about your crypto project.
+
+### Fund Your Account Balance 💳
+
+Add funds to your account in SOL or TORSY tokens to get started.
+Purchase a Raid Package 🎯:
+
+Choose a package tailored to your goals (e.g., number of tasks). Payments can be made in SOL or TORSY tokens.
+Configure the Mission 🛠️:
+
+Set your campaign objectives (e.g., likes, retweets, registrations), the duration, and specific instructions for each task.
+Launch the Campaign and Track Results 📊:
+
+Once the mission is live, monitor engagement and performance in real time through the user-friendly dashboard.
+Reap the Benefits 🚀:
+
+Witness a surge in exposure, traffic, and engagement for your project while boosting its visibility and credibility across social media.
