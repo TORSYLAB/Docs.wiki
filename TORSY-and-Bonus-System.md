@@ -3,50 +3,50 @@ The TORSY and bonus system is designed to boost user engagement while rewarding 
 
 ***
 
-# TORSY System
-## How to Earn TORSY?
+# TORSY System 🔄
+## How to Earn TORSY? 🪙
 
 ![Capture d'écran 2025-01-13 182922](https://github.com/user-attachments/assets/ab9fd672-7b73-4019-88a6-32ed513ef655)
 
 ## How to Use TORSY?
 
-`* Unlock Badges: Advance through levels (Torsy Legion → Torsy Whales).`
+`* 🛡️ Unlock Badges: Advance through levels (Torsy Legion → Torsy Whales).`
 
-`* Direct Rewards: Redeem TORSY for perks (exclusive modules, discounts).`
+`* 🎁 Direct Rewards: Redeem TORSY for perks (exclusive modules, discounts).`
 
-`* Leaderboard Rankings: Top users appear in weekly/monthly rankings.`
+`* 📈 Leaderboard Rankings: Top users appear in weekly/monthly rankings.`
 
-# Bonus System
+# Bonus System 🎉
 
 ![bonus](https://github.com/user-attachments/assets/1b515a5e-cdc7-4586-a9ad-58c4a6805129)
 
-# TORSY Tracking and Monitoring
+# TORSY Tracking and Monitoring 📊
 
-## User Dashboard
+## User Dashboard 💻
 
 `Each user has a personalized dashboard showing:`
 
-`* Total accumulated TORSY.`
+`* 💰 Total accumulated TORSY.`
 
-`* Mission-specific TORSY earnings.`
+`* 🏅 Mission-specific TORSY earnings.`
 
-`* Progress toward the next badge.`
+`* 🚀 Progress toward the next badge.`
 
-`* History of bonuses received.`
+`* 🎉 History of bonuses received.`
 
-## Leaderboard and Cycles
+## Leaderboard and Cycles 🔄
 
-`* Rankings reset monthly, offering everyone a chance to stand out.`
+`* 🏆 Rankings reset monthly, offering everyone a chance to stand out.`
 
-`* TORSY remains valid for unlocking badges and claiming rewards.`
+`* 💎 TORSY remains valid for unlocking badges and claiming rewards.`
 
-# Redeeming TORSY
+# Redeeming TORSY 🪙
 
-## TORSY Exchange
+## TORSY Exchange 🎁
 
-`* Rewards: Access premium packages, exclusive missions, or events.`
+`* 🎯 Rewards: Access premium packages, exclusive missions, or events.`
 
-`* Redemption: Based on the activity or reward type.`
+`* 🔓 Access Levels: Use TORSY for progression in the ecosystem.`
 
 ***
 
@@ -56,15 +56,15 @@ The TORSY and bonus system is designed to boost user engagement while rewarding 
 
 # Strategy to Maximize TORSY
 
-`1. Plan Missions: Focus on tasks with higher TORSY rewards.`
+`1. 📅 Plan Missions: Focus on tasks with higher TORSY rewards.`
 
-`2. Stay Consistent: Participate daily for consistency bonuses.`
+`2. ✅ Stay Consistent: Participate daily for consistency bonuses.`
 
-`3. Collaborate: Team missions offer extra bonuses.`
+`3. 🤝 Collaborate: Team missions offer extra bonuses.`
 
-`4. Join Events: Participate in special raids and challenges for maximum returns.`
+`4. 🎉 Join Events: Participate in special raids and challenges for maximum returns.`
 
-# Badge and Level Structure
+# Badge and Level Structure 🏅
 
 ![bn](https://github.com/user-attachments/assets/040f90f7-6394-4df7-9b18-a67295ef7840)
 
