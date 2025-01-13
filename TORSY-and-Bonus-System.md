@@ -66,5 +66,6 @@ The TORSY and bonus system is designed to boost user engagement while rewarding 
 
 # Badge and Level Structure
 
-![earn](https://github.com/user-attachments/assets/92a6b1ca-c8f1-4927-bf45-17ef0ab66984)
+![bn](https://github.com/user-attachments/assets/040f90f7-6394-4df7-9b18-a67295ef7840)
+
 
