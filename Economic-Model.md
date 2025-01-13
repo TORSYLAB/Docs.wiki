@@ -37,7 +37,7 @@ Users actively participate in raid missions and are rewarded fairly:
 
 * TORSY tokens earned by users are reinjected into the system, creating a dynamic economic loop.
 
-2.Mutually Beneficial Engagement 🤝
+2. Mutually Beneficial Engagement 🤝
 
 * Users are rewarded for contributing, while projects gain visibility and achieve their marketing goals.
 
