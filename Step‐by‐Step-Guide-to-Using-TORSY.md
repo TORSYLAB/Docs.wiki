@@ -17,7 +17,10 @@
 * Earn TORSY tokens or other rewards, which are credited directly to your integrated platform balance.
 
 > These TORSY tokens can be:
+
 > Used for additional activities on the platform.
+
 > Exchanged or transferred to your Phantom Wallet for further use.
+
 > With TORSY Engage to Earn, turning your engagement into real rewards has never been easier! 🚀
 
