@@ -33,7 +33,9 @@
 # 5. Torsy Reapers 💀⚡
 
 `* Description: Bold and powerful traders excelling in team missions.`
+
 `* Role: Models of coordination, leadership, and teamwork during collaborative events.`
+
 `* Objective: Showcase the importance of synergy and teamwork for achieving remarkable results.`
 
 # 6. Torsy Whales 🐋🏆
