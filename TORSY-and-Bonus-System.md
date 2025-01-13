@@ -12,7 +12,7 @@ The TORSY and bonus system is designed to boost user engagement while rewarding 
 
 `* 🛡️ Unlock Badges: Advance through levels (Torsy Legion → Torsy Whales).`
 
-`* 🎁 Direct Rewards: Redeem TORSY for perks (exclusive modules, discounts).`
+`* 🎁 Direct Rewards: Redeem TORSY for perks (exclusive modules, Airdrops, Challenges etc..).`
 
 `* 📈 Leaderboard Rankings: Top users appear in weekly/monthly rankings.`
 
