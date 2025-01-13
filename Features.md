@@ -8,7 +8,7 @@ Users actively participate in marketing campaigns by completing fun and straight
 
 3. Complete project-defined tasks 🛠️: These can include creating original content or participating in surveys.
 
-## Rewards:
+**Rewards:**
 
 By completing these missions, users earn:
 
