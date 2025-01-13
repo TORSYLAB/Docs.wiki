@@ -57,6 +57,14 @@ The TORSY and bonus system is designed to boost user engagement while rewarding 
 # 5. Strategy to Maximize TORSY
 
 `1. Plan Missions: Focus on tasks with higher TORSY rewards.`
-`1. Stay Consistent: Participate daily for consistency bonuses.`
-`1. Collaborate: Team missions offer extra bonuses.`
-`1. Join Events: Participate in special raids and challenges for maximum returns.`
+
+`2. Stay Consistent: Participate daily for consistency bonuses.`
+
+`3. Collaborate: Team missions offer extra bonuses.`
+
+`4. Join Events: Participate in special raids and challenges for maximum returns.`
+
+# 6. Badge and Level Structure
+
+![earn](https://github.com/user-attachments/assets/92a6b1ca-c8f1-4927-bf45-17ef0ab66984)
+
