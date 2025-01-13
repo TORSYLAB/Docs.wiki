@@ -22,5 +22,28 @@
 
 `* Objective: Highlight mastery of raids and encourage curiosity for more complex technical challenges.`
 
+# 4. Torsy Guardians 🛡️✨
+
+`* Description: Independent and bold leaders defending the interests of the Torsy community.`
+
+`* Role: Guardians of security, trading, and collective well-being.`
+
+`* Objective: Build trust, maintain harmony, and protect the Torsy ecosystem.`
+
+# 5. Torsy Reapers 💀⚡
+
+`* Description: Bold and powerful traders excelling in team missions.`
+`* Role: Models of coordination, leadership, and teamwork during collaborative events.`
+`* Objective: Showcase the importance of synergy and teamwork for achieving remarkable results.`
+
+# 6. Torsy Whales 🐋🏆
+
+`* Description: Elite gladiators ready to tackle any challenge and ensure mission success.`
+
+`* Role: Icons of success, symbolizing excellence and the ability to push limits.`
+
+`* Objective: Maintain security, push performance boundaries, and inspire the entire community through commitment.`
+
+
 
 
