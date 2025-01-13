@@ -31,7 +31,7 @@ Users actively participate in raid missions and are rewarded fairly:
 * A portion of the collected funds is directly allocated to reward users, ensuring a balanced ecosystem.
 * Another portion is reinvested to enhance the platform and develop new features.
 
-### Why Is This Model Sustainable? 🌍
+# Why Is This Model Sustainable? 🌍
 
 1. Circular Ecosystem 🔄
 
