@@ -2,11 +2,11 @@
 
 ### Connect with Your Twitter Account 🐦:
 
-* 1. Access the TORSY application and log in seamlessly using your Twitter account to link your profile.
+* Access the TORSY application and log in seamlessly using your Twitter account to link your profile.
 
 ###  Join a Raid Mission 🎯:
 
-* 2. Browse the available missions, pick the ones you’re interested in, and review the required actions (e.g., likes, retweets, comments).
+* Browse the available missions, pick the ones you’re interested in, and review the required actions (e.g., likes, retweets, comments).
 
 ### Complete the Tasks ✅:
 
