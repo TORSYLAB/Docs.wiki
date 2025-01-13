@@ -2,22 +2,16 @@ The TORSY and bonus system is designed to boost user engagement while rewarding 
 
 ***
 
+# 1. TORSY System
+## 1.1. How to Earn TORSY?
+
 <html>
 <body>
-<!--StartFragment--><h3><strong>1. TORSY System</strong></h3><h4><strong>1.1. How to Earn TORSY?</strong></h4>
+<!--StartFragment-->
 Mission Type | Action | TORSY Reward
 -- | -- | --
-Basic Missions | Like on Twitter | 4 TORSY (~$0.01)
-  | Retweet a post | 6 TORSY (~$0.017)
-  | Comment on a post | 8 TORSY (~$0.022)
-Advanced Missions | Share content on Telegram | 10 TORSY (~$0.028)
-  | Create a post mentioning the project | 18 TORSY (~$0.05)
-  | Participate in a Telegram discussion | 12 TORSY (~$0.033)
-Special Activities | Join events (AMA, challenges) | 36 TORSY (~$0.1)
-  | Group or collaborative missions | Variable per task
-Performance Bonus | Complete all missions in a raid | 18 TORSY (~$0.05)
-  | First to complete a mission | 8 TORSY (~$0.022)
 
-<!--EndFragment-->
+
+</tbody><!--EndFragment-->
 </body>
 </html>
