@@ -30,3 +30,19 @@ Users actively participate in raid missions and are rewarded fairly:
 
 * A portion of the collected funds is directly allocated to reward users, ensuring a balanced ecosystem.
 * Another portion is reinvested to enhance the platform and develop new features.
+
+### Why Is This Model Sustainable? 🌍
+
+1. Circular Ecosystem 🔄
+
+* TORSY tokens earned by users are reinjected into the system, creating a dynamic economic loop.
+
+2.Mutually Beneficial Engagement 🤝
+
+* Users are rewarded for contributing, while projects gain visibility and achieve their marketing goals.
+
+3. Attractiveness for Projects 🚀
+
+* Campaigns deliver measurable ROI by targeting an active and relevant audience, encouraging project owners to fund more missions.
+
+> With this model, TORSY Engage to Earn ensures a balanced economy that values user contributions and project investments, fostering a thriving and impactful crypto marketing ecosystem. 🌟
