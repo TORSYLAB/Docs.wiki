@@ -22,7 +22,7 @@ Benefits for Anna:
 ***
 
 
-Scenario for Project Owner 🪙
+# Scenario for Project Owner 🪙
 
 Example:
 A crypto project wants to promote its token before the ICO. The team purchases a package of 150 tasks to boost visibility on Twitter and Telegram.
@@ -44,4 +44,6 @@ With this package, the project achieves:
 
 ***
 
-**TORSY Engage to Earn bridges the gap between passionate users and ambitious projects, delivering impactful marketing results while rewarding active community participation. 🚀**
+TORSY Engage to Earn bridges the gap between passionate users and ambitious projects, delivering impactful marketing results while rewarding active community participation. 🚀
+***
+
