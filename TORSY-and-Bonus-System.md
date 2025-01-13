@@ -50,11 +50,11 @@ The TORSY and bonus system is designed to boost user engagement while rewarding 
 
 ***
 
-## Leaderboard Rewards
+## Leaderboard Rewards 🏆
 
 ![Lea](https://github.com/user-attachments/assets/0185b726-ba78-4994-aeb1-9a0bcdbf69bc)
 
-# Strategy to Maximize TORSY
+# Strategy to Maximize TORSY 🔥
 
 `1. 📅 Plan Missions: Focus on tasks with higher TORSY rewards.`
 
