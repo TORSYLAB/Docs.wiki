@@ -17,10 +17,9 @@ Users actively participate in raid missions and are rewarded fairly:
 
 * Access to exclusive content, VIP privileges, or bonus rewards provided by partner projects (e.g., NFTs, early access to features or events).
 
-### Campaign Funding 🪙
+# Campaign Funding 🪙
 
-Project owners finance their campaigns through a flexible and accessible model:
-***
+> Project owners finance their campaigns through a flexible and accessible model:
 
 1. Payments in TORSY or SOL 💰
 
