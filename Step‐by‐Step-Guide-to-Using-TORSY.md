@@ -1,18 +1,18 @@
-# For User Army : 🛡️
+# For User Army 🛡️
 
-### Connect with Your Twitter Account 🐦:
+### Connect with Your Twitter Account 🐦
 
 * Access the TORSY application and log in seamlessly using your Twitter account to link your profile.
 
-###  Join a Raid Mission 🎯:
+###  Join a Raid Mission 🎯
 
 * Browse the available missions, pick the ones you’re interested in, and review the required actions (e.g., likes, retweets, comments).
 
-### Complete the Tasks ✅:
+### Complete the Tasks ✅
 
 * Perform the requested actions within the specified deadlines and track your progress directly on the app.
 
-### Receive Your Rewards 💎:
+### Receive Your Rewards 💎
 
 * Earn TORSY tokens or other rewards, which are credited directly to your integrated platform balance.
 
