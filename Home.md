@@ -24,31 +24,32 @@ Whether you're a crypto enthusiast looking to earn rewards or a project owner wa
 
 `4️⃣ Earn TORSY Rewards: Get paid in TORSY tokens 💎 and unlock exclusive perks.`
 
+
 ## For Crypto Projects (Token Owners) 🪙
 
-1️⃣ Register & Fund: Connect your Phantom Wallet and add TORSY or SOL funds.
+`1️⃣ Register & Fund: Connect your Phantom Wallet and add TORSY or SOL funds.`
 
-2️⃣ Launch a Campaign: Purchase a raid package based on marketing needs.
+`2️⃣ Launch a Campaign: Purchase a raid package based on marketing needs.`
 
-3️⃣ Set Up Missions: Define tasks (likes, retweets, community growth).
+`3️⃣ Set Up Missions: Define tasks (likes, retweets, community growth).`
 
-4️⃣ Track Performance: Use the TORSY dashboard to monitor engagement and impact.
+`4️⃣ Track Performance: Use the TORSY dashboard to monitor engagement and impact.`
 
 
 ***
 
 ## Key Features 🌟
 
-✅ Engage-to-Earn Rewards: Earn TORSY tokens for supporting crypto projects.
 
-✅ Social Media Missions: Complete Twitter and Telegram tasks for rewards.
+`✅ Engage-to-Earn Rewards: Earn TORSY tokens for supporting crypto projects.`
 
-✅ Gamified Ranking System: Unlock badges and levels from Torsy Legion to Torsy Whales 🐋.
+`✅ Social Media Missions: Complete Twitter and Telegram tasks for rewards.`
 
-✅ Leaderboard & Bonuses: Top users win extra rewards and exclusive perks.
+`✅ Gamified Ranking System: Unlock badges and levels from Torsy Legion to Torsy Whales 🐋.`
 
-✅ Live Campaign Tracking: Real-time engagement analytics for project owners.
+`✅ Leaderboard & Bonuses: Top users win extra rewards and exclusive perks.`
 
+`✅ Live Campaign Tracking: Real-time engagement analytics for project owners.`
 
 
 ***
@@ -63,7 +64,7 @@ Advanced Tasks: Share content, create posts, join discussions (up to 36 TORSY).
 
 Special Activities: Participate in AMA events, team challenges, or exclusive raids.
 
-### 🔄 TORSY Exchange & Benefits
+### TORSY Exchange & Benefits 🔄
 
 Convert TORSY to other crypto assets.
 
