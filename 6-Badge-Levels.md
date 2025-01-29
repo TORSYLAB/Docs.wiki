@@ -50,7 +50,7 @@
 
 # Torsy Whales 🐋🏆
 
-> > > > > > <img width="120" alt="badge-6" src="https://github.com/user-attachments/assets/bf149d1b-5dd0-4e1c-937e-0fb2500110b8" />
+> > > > > > <img width="140" alt="badge-6" src="https://github.com/user-attachments/assets/bf149d1b-5dd0-4e1c-937e-0fb2500110b8" />
 
 `* Description: Elite gladiators ready to tackle any challenge and ensure mission success.`
 
