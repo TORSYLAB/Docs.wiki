@@ -1,6 +1,6 @@
 # 1. Torsy Legion 🛡️
 
-> >  <img width="50" alt="badge-1" src="https://github.com/user-attachments/assets/52aae247-46c3-43a3-b0cf-5fa625717ad9" />
+> <img width="50" alt="badge-1" src="https://github.com/user-attachments/assets/52aae247-46c3-43a3-b0cf-5fa625717ad9" />
 
 `* Description: A united group of users bound together in the Web3 universe.`
 
@@ -9,6 +9,8 @@
 `* Objective: Encourage participation and motivate new users to advance to higher levels.`
 
 # 2. Torsy Vanguard ⚔️
+
+> > <img width="118" alt="badge-2" src="https://github.com/user-attachments/assets/156c01a8-faa9-4d8e-bf1b-8cdca193fec0" />
 
 `* Description: Professional raiders leading the charge by completing strategic challenges.`
 
