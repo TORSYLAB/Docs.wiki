@@ -1,6 +1,6 @@
 # 1. Torsy Legion 🛡️
 
->  <img width="50" alt="badge-1" src="https://github.com/user-attachments/assets/52aae247-46c3-43a3-b0cf-5fa625717ad9" />
+> >  <img width="50" alt="badge-1" src="https://github.com/user-attachments/assets/52aae247-46c3-43a3-b0cf-5fa625717ad9" />
 
 `* Description: A united group of users bound together in the Web3 universe.`
 
