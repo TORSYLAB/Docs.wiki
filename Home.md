@@ -34,3 +34,20 @@ Whether you're a crypto enthusiast looking to earn rewards or a project owner wa
 
 4️⃣ Track Performance: Use the TORSY dashboard to monitor engagement and impact.
 
+
+***
+
+## Key Features 🌟
+
+✅ Engage-to-Earn Rewards: Earn TORSY tokens for supporting crypto projects.
+
+✅ Social Media Missions: Complete Twitter and Telegram tasks for rewards.
+
+✅ Gamified Ranking System: Unlock badges and levels from Torsy Legion to Torsy Whales 🐋.
+
+✅ Leaderboard & Bonuses: Top users win extra rewards and exclusive perks.
+
+✅ Live Campaign Tracking: Real-time engagement analytics for project owners.
+
+
+
