@@ -11,6 +11,7 @@ Whether you're a crypto enthusiast looking to earn rewards or a project owner wa
 
 ***
 
+
 # How It Works? 🛠️
 
 ## For Users (User Army) 🛡️
@@ -26,6 +27,10 @@ Whether you're a crypto enthusiast looking to earn rewards or a project owner wa
 ## For Crypto Projects (Token Owners) 🪙
 
 1️⃣ Register & Fund: Connect your Phantom Wallet and add TORSY or SOL funds.
+
 2️⃣ Launch a Campaign: Purchase a raid package based on marketing needs.
+
 3️⃣ Set Up Missions: Define tasks (likes, retweets, community growth).
+
 4️⃣ Track Performance: Use the TORSY dashboard to monitor engagement and impact.
+
