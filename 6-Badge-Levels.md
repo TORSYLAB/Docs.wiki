@@ -10,7 +10,7 @@
 
 # 2. Torsy Vanguard ⚔️
 
-> > <img width="60" alt="badge-2" src="https://github.com/user-attachments/assets/156c01a8-faa9-4d8e-bf1b-8cdca193fec0" />
+> > <img width="70" alt="badge-2" src="https://github.com/user-attachments/assets/156c01a8-faa9-4d8e-bf1b-8cdca193fec0" />
 
 `* Description: Professional raiders leading the charge by completing strategic challenges.`
 
@@ -20,6 +20,8 @@
 
 # 3. Torsy Warriors 🛠️
 
+> > > <img width="80" alt="badge-3" src="https://github.com/user-attachments/assets/6635daa6-f59e-4b9a-8a55-5f8927f7702f" />
+
 `* Description: Dedicated fighters demonstrating exceptional skills and active involvement in trading rooms.`
 
 `* Role: Experts in their field, tackling advanced modules and missions.`
@@ -27,6 +29,8 @@
 `* Objective: Highlight mastery of raids and encourage curiosity for more complex technical challenges.`
 
 # 4. Torsy Guardians 🛡️✨
+
+> > > > <img width="90" alt="badge-4" src="https://github.com/user-attachments/assets/3d533e4c-f03f-4052-89fe-bde9523ebae6" />
 
 `* Description: Independent and bold leaders defending the interests of the Torsy community.`
 
