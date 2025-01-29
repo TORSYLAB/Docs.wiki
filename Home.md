@@ -7,3 +7,22 @@
 **For crypto projects 🪙**, TORSY offers an effective marketing solution by leveraging an active community to increase brand awareness, engagement, and credibility.
 
 Whether you're a crypto enthusiast looking to earn rewards or a project owner wanting to amplify your reach, TORSY Engage to Earn is the ultimate Engage-to-Earn platform. 🚀
+
+
+***
+
+# How It Works? 🛠️
+
+## For Users (User Army) 🛡️
+
+1️⃣ Sign Up & Connect: Log in using your Twitter 🐦 and connect your Phantom Wallet.
+2️⃣ Join Raids: Browse available missions (Twitter likes, retweets, comments, Telegram tasks).
+3️⃣ Complete Tasks: Engage with crypto projects and fulfill mission requirements.
+4️⃣ Earn TORSY Rewards: Get paid in TORSY tokens 💎 and unlock exclusive perks.
+
+## For Crypto Projects (Token Owners) 🪙
+
+1️⃣ Register & Fund: Connect your Phantom Wallet and add TORSY or SOL funds.
+2️⃣ Launch a Campaign: Purchase a raid package based on marketing needs.
+3️⃣ Set Up Missions: Define tasks (likes, retweets, community growth).
+4️⃣ Track Performance: Use the TORSY dashboard to monitor engagement and impact.
