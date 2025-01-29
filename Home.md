@@ -51,3 +51,25 @@ Whether you're a crypto enthusiast looking to earn rewards or a project owner wa
 
 
 
+***
+
+## Earning with TORSY 💎
+
+### Reward Structure 🎯
+
+Basic Missions: Like, retweet, comment on posts (earn up to 18 TORSY).
+
+Advanced Tasks: Share content, create posts, join discussions (up to 36 TORSY).
+
+Special Activities: Participate in AMA events, team challenges, or exclusive raids.
+
+### 🔄 TORSY Exchange & Benefits
+
+Convert TORSY to other crypto assets.
+
+Use tokens for VIP perks, discounts, and premium features.
+
+Progress through tiers and rankings for higher earnings.
+
+
+
