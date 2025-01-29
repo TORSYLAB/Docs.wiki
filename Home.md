@@ -95,6 +95,6 @@ Whether you're a crypto enthusiast looking to earn rewards or a project owner wa
 
 📚 Explore the Wiki for Guides, Tips, and FAQs
 
-💬 Join the TORSY Community on Telegram & Twitter
+💬 Join the TORSY Community on [Telegram](https://t.me/torsytalks) & [Twitter](https://x.com/torsy_torsy)
 
 💡 TORSY Engage to Earn – Turning Engagement into Rewards! 🚀
