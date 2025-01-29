@@ -4,7 +4,7 @@
 
 * Access the TORSY application and log in seamlessly using your Twitter account to link your profile.
 
-![login](https://github.com/user-attachments/assets/a5e12035-73c9-40d8-876d-68866bfcdc4d)
+        ![login](https://github.com/user-attachments/assets/a5e12035-73c9-40d8-876d-68866bfcdc4d)
 
 
 ###  Join a Raid Mission 🎯
