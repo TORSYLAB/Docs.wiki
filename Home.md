@@ -16,8 +16,11 @@ Whether you're a crypto enthusiast looking to earn rewards or a project owner wa
 ## For Users (User Army) 🛡️
 
 1️⃣ Sign Up & Connect: Log in using your Twitter 🐦 and connect your Phantom Wallet.
+
 2️⃣ Join Raids: Browse available missions (Twitter likes, retweets, comments, Telegram tasks).
+
 3️⃣ Complete Tasks: Engage with crypto projects and fulfill mission requirements.
+
 4️⃣ Earn TORSY Rewards: Get paid in TORSY tokens 💎 and unlock exclusive perks.
 
 ## For Crypto Projects (Token Owners) 🪙
