@@ -1,4 +1,4 @@
-# 1. Torsy Legion 🛡️![](https://app.torsy.meme/assets/images/badge-1.png)
+# 1. Torsy Legion 🛡️
 
 `* Description: A united group of users bound together in the Web3 universe.`
 
