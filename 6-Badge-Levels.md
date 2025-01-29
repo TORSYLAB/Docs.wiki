@@ -1,4 +1,4 @@
-# 1. Torsy Legion 🛡️
+# Torsy Legion 🛡️
 
 > <img width="60" alt="badge-1" src="https://github.com/user-attachments/assets/52aae247-46c3-43a3-b0cf-5fa625717ad9" />
 
@@ -8,7 +8,7 @@
 
 `* Objective: Encourage participation and motivate new users to advance to higher levels.`
 
-# 2. Torsy Vanguard ⚔️
+# Torsy Vanguard ⚔️
 
 > > <img width="70" alt="badge-2" src="https://github.com/user-attachments/assets/156c01a8-faa9-4d8e-bf1b-8cdca193fec0" />
 
@@ -18,7 +18,7 @@
 
 `* Objective: Inspire leadership and determination in raids while motivating the community.`
 
-# 3. Torsy Warriors 🛠️
+# Torsy Warriors 🛠️
 
 > > > <img width="80" alt="badge-3" src="https://github.com/user-attachments/assets/6635daa6-f59e-4b9a-8a55-5f8927f7702f" />
 
@@ -28,7 +28,7 @@
 
 `* Objective: Highlight mastery of raids and encourage curiosity for more complex technical challenges.`
 
-# 4. Torsy Guardians 🛡️✨
+# Torsy Guardians 🛡️✨
 
 > > > > <img width="90" alt="badge-4" src="https://github.com/user-attachments/assets/3d533e4c-f03f-4052-89fe-bde9523ebae6" />
 
@@ -38,7 +38,7 @@
 
 `* Objective: Build trust, maintain harmony, and protect the Torsy ecosystem.`
 
-# 5. Torsy Reapers 💀⚡
+# Torsy Reapers 💀⚡
 
 `* Description: Bold and powerful traders excelling in team missions.`
 
@@ -46,7 +46,7 @@
 
 `* Objective: Showcase the importance of synergy and teamwork for achieving remarkable results.`
 
-# 6. Torsy Whales 🐋🏆
+# Torsy Whales 🐋🏆
 
 `* Description: Elite gladiators ready to tackle any challenge and ensure mission success.`
 
