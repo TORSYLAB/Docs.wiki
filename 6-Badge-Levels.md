@@ -40,7 +40,7 @@
 
 # Torsy Reapers 💀⚡
 
-> > > > > <img width="100" alt="badge-5" src="https://github.com/user-attachments/assets/4e460fe7-516b-405c-8bbf-94780a8e3ded" />
+> > > > > <img width="150" alt="badge-5" src="https://github.com/user-attachments/assets/4e460fe7-516b-405c-8bbf-94780a8e3ded" />
 
 `* Description: Bold and powerful traders excelling in team missions.`
 
@@ -50,7 +50,7 @@
 
 # Torsy Whales 🐋🏆
 
-> > > > > > <img width="205" alt="badge-6" src="https://github.com/user-attachments/assets/bf149d1b-5dd0-4e1c-937e-0fb2500110b8" />
+> > > > > > <img width="120" alt="badge-6" src="https://github.com/user-attachments/assets/bf149d1b-5dd0-4e1c-937e-0fb2500110b8" />
 
 `* Description: Elite gladiators ready to tackle any challenge and ensure mission success.`
 
