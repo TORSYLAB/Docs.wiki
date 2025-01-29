@@ -30,7 +30,7 @@
 
 # Torsy Guardians 🛡️✨
 
-> > > > <img width="90" alt="badge-4" src="https://github.com/user-attachments/assets/3d533e4c-f03f-4052-89fe-bde9523ebae6" />
+> > > > <img width="100" alt="badge-4" src="https://github.com/user-attachments/assets/3d533e4c-f03f-4052-89fe-bde9523ebae6" />
 
 `* Description: Independent and bold leaders defending the interests of the Torsy community.`
 
