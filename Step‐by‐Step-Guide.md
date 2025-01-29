@@ -8,14 +8,15 @@ To ensure a smooth experience on the TORSY Engage to Earn platform, please note:
 
 `🔹 Wallet Compatibility: The Phantom Wallet is not compatible with Twitter accounts linked via Gmail login.`
 
-`🔹 Withdrawals: To successfully withdraw your TORSY tokens, your Twitter account must be accessible with a password (not just Gmail authentication).`
-
 ✅ Action Required: If you signed up using Gmail, update your Twitter settings to enable password login to avoid withdrawal issues.
 
 💡 Need help? Contact TORSY Support for assistance. 🚀
 
 
-### Connect with Your Twitter Account 🐦
+***
+
+
+## Connect with Your Twitter Account 🐦
 
 * Access the TORSY application and log in seamlessly using your Twitter account to link your profile.
 
