@@ -4,6 +4,9 @@
 
 * Access the TORSY application and log in seamlessly using your Twitter account to link your profile.
 
+![login](https://github.com/user-attachments/assets/a5e12035-73c9-40d8-876d-68866bfcdc4d)
+
+
 ###  Join a Raid Mission 🎯
 
 * Browse the available missions, pick the ones you’re interested in, and review the required actions (e.g., likes, retweets, comments).
